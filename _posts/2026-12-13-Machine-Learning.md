@@ -81,3 +81,17 @@ flowchart LR
 ### UNDERSTANDING PATTERN RECOGNNITION PIPELINE FOR CV
 
 ![Image explains PR process and feedback loop](/pr-pipeline.png.png)
+Fig1:- Image explains PR process and feedback loop
+
+```mermaid
+flowchart LR
+    A((Patters)) -> [Measured Values] -> [Feature value] -> X X[Feature Vector]
+```
+X = [x1, x2, ... , xd]
+```mermaid
+flowchart LR
+    X -> [CLASSIFIER] -> D[Decision Making]
+    D -> Hard decision
+    D -> Soft decision
+```
+ 
