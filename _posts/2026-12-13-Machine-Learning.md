@@ -45,7 +45,7 @@ Patters include:-
 
 Let us focus on the example of Computer Vision for pattern recognition.
 
-### Computer Vision
+### Computer Vision (CV)
 This is a field which deals with enabling computers to see, identify, process images in a manner similar to humans.
 
 **COMPUTER VISION PROCESS**
@@ -63,4 +63,22 @@ flowchart LR
 * Preprocessing - Image enhancement and image reconstruction
 * Segmentation - Isolating objects within the image
 * Feature Extraction - raw image pixel conversion to numerical features like:- edges, corners, texture and deep embedding
+* Classification - Object identification (target)
 
+### PATTERN RECOGNITION
+**Pattern** :- A object, process or event which can be given a distinct name. (something which reoccurs with consistency)
+
+**Pattern Class** :- A group of patterns sharing some attributes and originating from the same place (source).
+
+**Recognition / Classification** :- assigning objects a prescribed class.
+**Classifier** :- any machine which carries out classification.
+
+### APPROCHES TO PATTERN RECOGNITION (PR)
+* **Statistical PR** - based on underlying statistical model of patterns and classes.
+* **Structural (or syntactic) PR** - pattern classes which are represented by means of formal structures like grammar, strings, automata, etc. (used for pattern description)
+* **Neural Networks** - classifier is represented as a network of cells modeling neurons of the human brain (connectionist approach - taking inspiration from brain architecture)
+
+### UNDERSTANDING PATTERN RECOGNNITION PIPELINE FOR CV
+
+![DES](<img width="676" height="95" alt="image" src="https://github.com/user-attachments/assets/7fbefe65-2c2b-402a-953e-aa33ec603336" />
+)
