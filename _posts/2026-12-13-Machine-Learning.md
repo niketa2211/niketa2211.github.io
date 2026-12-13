@@ -80,5 +80,4 @@ flowchart LR
 
 ### UNDERSTANDING PATTERN RECOGNNITION PIPELINE FOR CV
 
-![DES](<img width="676" height="95" alt="image" src="https://github.com/user-attachments/assets/7fbefe65-2c2b-402a-953e-aa33ec603336" />
-)
+![Image explains PR process and feedback loop](<img width="676" height="95" alt="Screenshot 2026-12-13 183744" src="https://github.com/user-attachments/assets/6b0d5aa3-dcc3-4d9a-8122-67d4383aaf97" />)
