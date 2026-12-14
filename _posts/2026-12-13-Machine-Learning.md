@@ -104,6 +104,11 @@ flowchart LR
 Fig2:- Image shows two different pattern classes w1 and w2, with each element having probability 1 of belonging to their respective classes.
 
 **SOFT DECISION**
+![Fig3](/soft-decision.png)
+Fig2:- Image shows two distinct patten classes w1 and w2, with certain elements, *say near the decision boundary*, are assigned a probability between 0-1, exclusive.
+
+**Membership Grade (μ)**
+This is that probability we mentioned in the description of fig1 and fig2.
 
 
 
