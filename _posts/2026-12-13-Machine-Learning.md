@@ -168,6 +168,23 @@ where :-
 **w<sub>o<sub>i</sub></sub>** -> Bias
 
 ## COMPONENTS OF PR SYSTEM
+![Fig8](/components-PR.png)
+-**Sensors and Preprocessing**
+-**Feature Extraction** :- aims to create *discriminative features* which are suitable for good classification.
+-**Teacher (Supervised Learning)** :- provides information about hidden state - this refers to the training data and ground-truth feedback, it's also referred to as a supervisor.
+-**Learning algorithm** - sets PR from training examples.
+
+### PR EXAMPLE (JOCKEY AND HOOPSTER RECOGNITION)
+TASK:- Identify whether given pattern matches with the class of *Jockey* or *Hoopster*.
+**The set of hidden states is Y** = {H,J}
+*HIDDEN STATE:- An unobservable which creates an observable output.*
+**Feature Space is X** = R<sup>2</sup>
+Here, **x** = [x1,x2], x1-> HEIGHT, x2-> WEIGHT
+<u>Training example</u> -> {(**x**1,y1),...,(**x**<sub>i</sub>,y<sub>i</sub>)}
+
+
+
+
 
 
 
