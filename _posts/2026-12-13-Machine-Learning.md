@@ -100,6 +100,11 @@ flowchart LR
     [Soft Decision]-> [USES FUZZY LOGIC]
 ```
 **HARD DECISION**
+![Fig2](/hard-decision.png.png)
+Fig2:- Image shows two different pattern classes w1 and w2, with each element having probability 1 of belonging to their respective classes.
+
+**SOFT DECISION**
+
 
 
  
