@@ -150,6 +150,8 @@ Here, X is the posterior probability.
 ### SUPERVISED LEARNING
 For each class, corresponding training data is available.
 The following figure shows this:-
+![Fig7](/supervised-learning.png)
+
 
 
 
