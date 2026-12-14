@@ -105,10 +105,28 @@ Fig2:- Image shows two different pattern classes w1 and w2, with each element ha
 
 **SOFT DECISION**
 ![Fig3](/soft-decision.png)
-Fig2:- Image shows two distinct patten classes w1 and w2, with certain elements, *say near the decision boundary*, are assigned a probability between 0-1, exclusive.
+Fig3:- Image shows two distinct patten classes w1 and w2, with certain elements, *say near the decision boundary*, are assigned a probability between 0-1, exclusive.
 
 **Membership Grade (μ)**
 This is that probability we mentioned in the description of fig1 and fig2.
+
+**DECSION BOUNDARY - FEATURE CLASSIFICATION**
+![fig4](/decision-boundary.png)
+Fig4:- Image shows the distinction between good and bad features. This made by evaluating how linear the decision boundary is.
+
+**CRTICALITY OF FEATURE SELECTION IN PATTERN RECOGNITION**
+let X be a 'd' dimensional feature vector.
+```mermaid
+flowchart LR
+    X -> [[x1,x2,...,xd]]
+```
+Here x_i is a feature which reveals a certain information about the pattern. 
+*Good Features* are those which are not affected by other features and don't influence other features.
+
+### PATTERN CLASSIFICATION (PC)
+PC is the process of information reduction and info mapping
+**INFORMATION MAPPING IN PC**
+
 
 
 
