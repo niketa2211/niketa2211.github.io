@@ -94,4 +94,12 @@ flowchart LR
     D -> Hard decision
     D -> Soft decision
 ```
+```mermaid
+flowchart LR
+    [Hard Decision] -> [DISCRETE BOUNDNAARY - USES CLASSICAL SET THEORY]
+    [Soft Decision]-> [USES FUZZY LOGIC]
+```
+**HARD DECISION**
+
+
  
