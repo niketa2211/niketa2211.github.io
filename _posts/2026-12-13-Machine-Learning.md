@@ -133,6 +133,25 @@ The overlapping within the pattern space, is due to the possibility that the a c
 **THE MAIN CHALLENGE OF PC**
 The previous fig shows a mapping from the pattern space and class membership space to the measurement space, however, in PC *measurements need to be mapped into class membership space*
 meaning a reverse mapping
+![Fig6](/mapping.png)
+Fig6:- The image shows the inverse classification.
+
+**DEFINITION OF PATTERN RECOGNITION**
+Determining the probability of a Fisher Vector (X), belonging to a particular class, within a class membership.
+```mermaid
+flowchart LR
+    [[P(wi|X)] -> [TARGET]
+```
+Here, X is the posterior probability.
+*Intuitively, we must find the probability of the class being wi given X is the Fisher vector.*
+
+**This is the core idea behind statistical machine learning**
+
+### SUPERVISED LEARNING
+For each class, corresponding training data is available.
+The following figure shows this:-
+
+
 
 
 
