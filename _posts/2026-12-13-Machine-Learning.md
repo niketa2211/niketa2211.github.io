@@ -126,6 +126,18 @@ Here x_i is a feature which reveals a certain information about the pattern.
 ### PATTERN CLASSIFICATION (PC)
 PC is the process of information reduction and info mapping
 **INFORMATION MAPPING IN PC**
+![fig5](/info-map.png)
+Fig5:- The images shows information is mapped from each set to another.
+The overlapping within the pattern space, is due to the possibility that the a class can have attributes of different patterns.
+
+**THE MAIN CHALLENGE OF PC**
+The previous fig shows a mapping from the pattern space and class membership space to the measurement space, however, in PC *measurements need to be mapped into class membership space*
+meaning a reverse mapping
+
+
+
+
+
 
 
 
