@@ -158,6 +158,16 @@ flowchart LR
 ### UNSUPERVISED LEARNING
 The fisher vector X is obtained and based on some *similarity* it is grouped or *clustered together* with other groups which have the similar features.
 These *similarities* are determined through a distance function.
+**DECISION BOUNDARY CONDITION** :- 
+g<sub>k</sub>(X) = g<sub>m</sub>(X)
+**LINEAR DISCRIIMINANT FUNCTION** :- 
+g<sub>i</sub>(X) is expressed as:-
+w<sub>i</sub><sup>T</sup>X + w<sub>o<sub>i</sub></sub>
+where :- 
+**w<sub>i</sub>** -> d*1 vector (**weight**) for class w<sub>i</sub>
+**w<sub>o<sub>i</sub></sub>** -> Bias
+
+## COMPONENTS OF PR SYSTEM
 
 
 
