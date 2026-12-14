@@ -151,6 +151,14 @@ Here, X is the posterior probability.
 For each class, corresponding training data is available.
 The following figure shows this:-
 ![Fig7](/supervised-learning.png)
+```mermaid
+flowchart LR
+    [PATTERN CLASS] -> [TRAIN MODEL] -> [TEST MODEL]
+```
+### UNSUPERVISED LEARNING
+The fisher vector X is obtained and based on some *similarity* it is grouped or *clustered together* with other groups which have the similar features.
+These *similarities* are determined through a distance function.
+
 
 
 
