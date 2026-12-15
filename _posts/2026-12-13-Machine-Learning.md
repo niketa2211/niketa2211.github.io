@@ -5,11 +5,11 @@ date: 2026-12-13
 ---
 ## INTRODUCTION TO MACHINE LEARNING
 Domain Hierarchy:- 
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     A[Artificial Intelligence] --> B[Machine Learning]
     B --> C[Deep Learning]    
-</div>
+</pre>
 
 ### Artificial Intelligence 
 Teaching Machines(Programms) to 'learn' and reason like humans.
@@ -22,19 +22,19 @@ Subdomain of machine learning where *neural networks* learn from huge amounts of
 
 **Difference Between Machine Learning and Programming**
 PROGRAMMING:-
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     input --> A[COMPUTER]
     data  --> A
     A --> output
-</div>
+</pre>
 ML:-
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     output --> B[COMPUTER]
     data --> B
     B --> input
-</div>
+</pre>
 ## Machine Perception
 This is about building a machine which can learn to perform pattern recognition, which is enabled by deploying different machine learning algorithms.
 Patters include:-
@@ -48,16 +48,16 @@ Let us focus on the example of Computer Vision for pattern recognition.
 This is a field which deals with enabling computers to see, identify, process images in a manner similar to humans.
 
 **COMPUTER VISION PROCESS**
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     A[CAMERA - Image Acquision] --> B[IMAGE PROCESSING - Pre-processing]
     B --> C[PATTERN RECOGNITION & AI ALGO - Decision making]
-</div>
+</pre>
 **HUMAN VISION PROCESS**
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     S[SEEING] --> P[PROCESSING] --> I[INTELLIGENT DECISION]
-</div>
+</pre>
 **FUNDAMENTAL STEPS IN IMAGE PROCESSIGN**
 * Preprocessing - Image enhancement and image reconstruction
 * Segmentation - Isolating objects within the image
@@ -81,22 +81,22 @@ flowchart LR
 
 ![Image explains PR process and feedback loop](/images/pr-pipeline.png.png)
 Fig1:- Image explains PR process and feedback loop
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     A((Patters)) --> [Measured Values] --> [Feature value] --> X[Feature Vector]
-</div>
+</pre>
 X = [x1, x2, ... , xd]
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     X --> A[CLASSIFIER] --> D[Decision Making]
     D --> Hard decision
     D --> Soft decision
-</div>
-<div class="mermaid">
+</pre>
+<pre class="mermaid">
 flowchart LR
     T[Hard Decision] --> R[DISCRETE BOUNDNAARY - USES CLASSICAL SET THEORY]
     Y[Soft Decision]--> G[USES FUZZY LOGIC]
-</div>
+</pre>
 **HARD DECISION**
 ![Fig2](/images/hard-decision.png.png)
 Fig2:- Image shows two different pattern classes w1 and w2, with each element having probability 1 of belonging to their respective classes.
@@ -114,10 +114,10 @@ Fig4:- Image shows the distinction between good and bad features. This made by e
 
 **CRTICALITY OF FEATURE SELECTION IN PATTERN RECOGNITION**
 let X be a 'd' dimensional feature vector.
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     X --> D[[x1,x2,...,xd]]
-</div>
+</pre>
 Here x_i is a feature which reveals a certain information about the pattern. 
 *Good Features* are those which are not affected by other features and don't influence other features.
 
@@ -136,10 +136,10 @@ Fig6:- The image shows the inverse classification.
 
 **DEFINITION OF PATTERN RECOGNITION**
 Determining the probability of a Fisher Vector (X), belonging to a particular class, within a class membership.
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     T[P(wi|X)] --> C[TARGET]
-</div>
+</pre>
 Here, X is the posterior probability.
 *Intuitively, we must find the probability of the class being wi given X is the Fisher vector.*
 
@@ -149,10 +149,10 @@ Here, X is the posterior probability.
 For each class, corresponding training data is available.
 The following figure shows this:-
 ![Fig7](/images/supervised-learning.png)
-<div class="mermaid">
+<pre class="mermaid">
 flowchart LR
     P[PATTERN CLASS] --> T[TRAIN MODEL] --> M[TEST MODEL]
-</div>
+</pre>
 ### UNSUPERVISED LEARNING
 The fisher vector X is obtained and based on some *similarity* it is grouped or *clustered together* with other groups which have the similar features.
 These *similarities* are determined through a distance function.
