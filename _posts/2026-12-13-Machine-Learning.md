@@ -187,6 +187,22 @@ Here, **x** = [x1,x2], x1-> HEIGHT, x2-> WEIGHT\
 Task:- Extract features which are good for classification.
 **Good features** -> *Objects from the same class have similar features value
                   -> *Objects from different classes have different value
+![Fig10](/feature.png)
+
+**CLASSIFIER**
+A classifier partitions a feature space 'X' into class-labeled regions such that:-
+X = X<sub>1</sub> U X<sub>2</sub> U ... U X<sub>|Y|</sub>
+and intersection of all the regions is 0, with no overlap.
+
+TARGET OF A CLASSIFIER:- Determining which region a particular feature vector **x** belongs to.
+
+**REPRESENTATION OF A CLASSIFIER**
+It is represented as a set of determinant functions:-
+            g<sub>i</sub>(**X**):X -> **R**,i=1,...,|c|
+It assigns a feature vector **X** to a class *i*, if:-  
+            g<sub>i</sub>(**X**)>g<sub>j</sub>(**X**) for all j!=i
+![Fig11](/
+    
 
 
 
