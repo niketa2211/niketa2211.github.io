@@ -13,5 +13,5 @@ Classifiers are designed while keeping in mind the need to minimize "risk"
 **Probability density function p(x) *(evidence)*** - How frequently a pattern is measured with a certain feature *value*.
 
 ### DECISION RULE USING CONDITIONAL PROBABILITY
-![Fig1](/prop.png)
+![Fig1](/images/prop.png)
 
