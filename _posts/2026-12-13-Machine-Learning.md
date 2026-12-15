@@ -183,6 +183,10 @@ Here, **x** = [x1,x2], x1-> HEIGHT, x2-> WEIGHT\
 <u>Training example</u> -> {(**x**1,y1),...,(**x**<sub>i</sub>,y<sub>i</sub>)}\
 ![Fig9](/graphical-rep.png)
 
+**FEATURE EXTRACTION**
+Task:- Extract features which are good for classification.
+**Good features** -> *Objects from the same class have similar features value
+                  -> *Objects from different classes have different value
 
 
 
