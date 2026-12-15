@@ -7,9 +7,8 @@ date: 2026-12-13
 Domain Hierarchy:- 
 <div class="mermaid">
 flowchart LR
-    A[Artificial Intelligence] --> B
-    B[Machine Learning] --> C[Deep Learning]
-    
+    A[Artificial Intelligence] --> B[Machine Learning]
+    B --> C[Deep Learning]    
 </div>
 
 ### Artificial Intelligence 
