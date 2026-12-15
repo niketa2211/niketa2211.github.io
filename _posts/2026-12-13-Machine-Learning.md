@@ -201,7 +201,8 @@ It is represented as a set of determinant functions:-
             g<sub>i</sub>(**X**):X -> **R**,i=1,...,|c|
 It assigns a feature vector **X** to a class *i*, if:-  
             g<sub>i</sub>(**X**)>g<sub>j</sub>(**X**) for all j!=i
-![Fig11](/
+![Fig11](/classifier.png)
+
     
 
 
