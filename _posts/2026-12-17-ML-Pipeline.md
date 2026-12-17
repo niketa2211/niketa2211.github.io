@@ -5,6 +5,7 @@ date: 2026-12-17
 ---
 ## MACHINE LEARNING PIPELINE
 ### DATA LOADING AND EXPLORATION
+[View Pyhton script](./data_handeling.py)
 
 
   
